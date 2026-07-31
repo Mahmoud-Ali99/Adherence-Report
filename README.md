@@ -12,19 +12,19 @@ Operation needs to track the adherence and shrinkage of the employees on daily b
 
 3- Tech Stack:
 
-Dashboard was used with the following tools:
+Tools used in the project:
 
-Power BI Desktop - Main Visualization platform to create the report
-Online SharePoint List - Used for the managers to submit their off-Qs requests
-Power Automate - Used to transform the data from the SharePoint forms to data repository.
-Power Query - Data transformation and cleaning
-DAX - Creating measures and calculated columns
-Data Modeling - Relationships established between tables
+📊 Power BI Desktop – Main visualization platform used to create the report
+📋 Online SharePoint List – Platform for managers to submit off‑Qs requests
+⚡ Power Automate – Transforms data from SharePoint forms into the data repository
+🧹 Power Query – Handles data transformation and cleaning
+➗ DAX – Used for creating measures and calculated columns
+🔗 Data Modeling – Establishes relationships between tables
 
 4- Data Sources:
 
-SharePoint Folders
-SharePoint Forms
+SharePoint Folders: Data used is created by Work force management team and shared through SharePoint folders
+SharePoint Forms: Managers submit their off-Qs requests 
 
 5- Highlights
 
